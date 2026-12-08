@@ -372,6 +372,9 @@ docs: update readme
 
 Projeto acadêmico desenvolvido por estudantes do curso de Ciência da Computação da Universidade Federal da Fronteira Sul (UFFS), Campus Chapecó.
 
+- João Victor Gilioli da Rosa
+- Sandro de Oliveira de Castro
+
 ## Considerações finais
 
 O AlimentaConsciente possui caráter acadêmico e educativo, restringindo sua atuação ao consumo de alimentos no ambiente doméstico.
