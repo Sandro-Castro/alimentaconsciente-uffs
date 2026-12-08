@@ -370,8 +370,6 @@ docs: update readme
 
 ## Equipe
 
-Projeto acadêmico desenvolvido por estudantes do curso de Ciência da Computação da Universidade Federal da Fronteira Sul (UFFS), Campus Chapecó.
-
 - João Victor Gilioli da Rosa
 - Sandro de Oliveira de Castro
 
