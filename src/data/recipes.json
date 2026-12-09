@@ -53,9 +53,12 @@
             "name": "Panelinha — bolinho de arroz (reaproveitamento)",
             "url": "https://panelinha.com.br/receita/bolinho-de-arroz-reaproveitamento"
         },
-        "image": "",
-        "imageCredit": "",
-        "imageSource": ""
+        "image": "rice-balls.webp",
+        "imageCredit": "Foto: Sintegrity (recorte)",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Bolinho_de_arroz_01.jpg",
+        "imageAlt": "Bolinhos de arroz dourados e de formato irregular, vistos de perto.",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
         "id": 2,
@@ -115,9 +118,12 @@
             "name": "Panelinha — torta de liquidificador com sobras de frango",
             "url": "https://panelinha.com.br/blog/ritalobo/post/marmita-de-chef-da-maristella-sodre"
         },
-        "image": "",
-        "imageCredit": "",
-        "imageSource": ""
+        "image": "chicken-and-vegetable-pie.webp",
+        "imageCredit": "Foto: mpellegr (recorte)",
+        "imageSource": "https://www.flickr.com/photos/22603251@N00/5139203117",
+        "imageAlt": "Fatia de torta de frango caseira com cobertura dourada e recheio desfiado em um prato.",
+        "imageLicense": "CC BY 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
     },
     {
         "id": 3,
@@ -168,9 +174,12 @@
             "name": "Panelinha — tutu de feijão feito com feijão que cozinhou demais",
             "url": "https://panelinha.com.br/blog/reaproveite/post/tutu-de-feijao-feito-com-o-feijao-que-cozinhou-demais"
         },
-        "image": "",
-        "imageCredit": "",
-        "imageSource": ""
+        "image": "bean-tutu.webp",
+        "imageCredit": "Foto: DAR7 (recorte)",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Tutu_de_feij%C3%A3o_27_05_2015_(4).JPG",
+        "imageAlt": "Tutu de feijão de textura espessa servido em uma travessa sobre uma toalha azul.",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
         "id": 4,
@@ -225,9 +234,12 @@
             "name": "Panelinha — bolo de banana",
             "url": "https://panelinha.com.br/receita/bolo-de-banana"
         },
-        "image": "",
-        "imageCredit": "",
-        "imageSource": ""
+        "image": "banana-cake.webp",
+        "imageCredit": "Foto: Steve wasilwa (recorte)",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Bananacake.JPG",
+        "imageAlt": "Bolo de banana redondo, sem cobertura, com a superfície dourada em um prato branco.",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
         "id": 5,
@@ -274,9 +286,12 @@
             "name": "Panelinha — geleia de maçã com ameixa (inspiração para adaptação com canela)",
             "url": "https://panelinha.com.br/receita/geleia-de-maca-com-ameixa"
         },
-        "image": "",
-        "imageCredit": "",
-        "imageSource": ""
+        "image": "apple-jam.webp",
+        "imageCredit": "Foto: whitneyinchicago (recorte)",
+        "imageSource": "https://www.flickr.com/photos/29298849@N05/4073024972",
+        "imageAlt": "Doce de maçã de textura cremosa e cor castanha em um pote de vidro com uma colher.",
+        "imageLicense": "CC BY 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
     },
     {
         "id": 6,
@@ -316,9 +331,12 @@
             "name": "Panelinha — smoothie de banana e manga (adaptação com leite)",
             "url": "https://panelinha.com.br/receita/smoothie-de-banana-e-manga"
         },
-        "image": "",
-        "imageCredit": "",
-        "imageSource": ""
+        "image": "banana-and-mango-smoothie.webp",
+        "imageCredit": "Foto: Irma Sakul (recorte)",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Mango_Banana_Smoothie.jpg",
+        "imageAlt": "Dois copos de vitamina amarela com canudos e pedaços de manga por cima.",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
         "id": 7,
@@ -369,9 +387,12 @@
             "name": "Panelinha — farofa de talo de couve",
             "url": "https://panelinha.com.br/receita/farofa-de-talo-de-couve"
         },
-        "image": "",
-        "imageCredit": "",
-        "imageSource": ""
+        "image": "onion-farofa.webp",
+        "imageCredit": "Foto ilustrativa de farofa de cebola: Melsj (recorte)",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Farofa_de_cebola.jpg",
+        "imageAlt": "Farofa dourada com pedaços de cebola em uma tigela branca.",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
         "id": 8,
@@ -426,9 +447,12 @@
             "name": "Embrapa — Manual do educador Sem Desperdício, pesto de rama de cenoura",
             "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1116008/1/ManualdoeducadorSemDesperdicio.pdf"
         },
-        "image": "",
-        "imageCredit": "",
-        "imageSource": ""
+        "image": "carrot-top-pesto.webp",
+        "imageCredit": "Foto: jules:stonesoup (recorte)",
+        "imageSource": "https://www.flickr.com/photos/58367355@N00/10677301475",
+        "imageAlt": "Pesto verde de folhas de cenoura em uma tigela avermelhada, ao lado de cenouras assadas.",
+        "imageLicense": "CC BY 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
     },
     {
         "id": 9,
@@ -493,9 +517,12 @@
             "name": "Secretaria de Saúde de Goiás — Alimentação Saudável e Sustentável, sopa de talos",
             "url": "https://goias.gov.br/saude/wp-content/uploads/sites/34/2016/01/alimentacao-saudavel-e-sustentavel-orientacoes-e-sugestoes-de-atividades-9f4.pdf"
         },
-        "image": "",
-        "imageCredit": "",
-        "imageSource": ""
+        "image": "vegetable-stem-soup.webp",
+        "imageCredit": "Foto: Scott Teresi (recorte)",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Simple_vegetable_soup_2009.jpg",
+        "imageAlt": "Sopa caseira com rodelas de cenoura e outros vegetais em uma tigela transparente.",
+        "imageLicense": "CC BY-SA 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
         "id": 10,
@@ -547,9 +574,12 @@
             "name": "Receitas Nestlé — brusqueta fácil",
             "url": "https://www.receitasnestle.com.br/receitas/brusqueta-facil"
         },
-        "image": "",
-        "imageCredit": "",
-        "imageSource": ""
+        "image": "bruschetta.webp",
+        "imageCredit": "Foto: Abi Porter (recorte)",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Tomato_and_basil_bruschetta_(4925749658).jpg",
+        "imageAlt": "Fatias de pão tostado cobertas com tomate picado e manjericão em um prato azul.",
+        "imageLicense": "CC BY 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
     },
     {
         "id": 11,
@@ -601,9 +631,12 @@
             "name": "Panelinha — pudim de pão (adaptação simples)",
             "url": "https://panelinha.com.br/receita/pudim-de-pao"
         },
-        "image": "",
-        "imageCredit": "",
-        "imageSource": ""
+        "image": "bread-pudding.webp",
+        "imageCredit": "Foto: Horacio Cambeiro (recorte)",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Bud%C3%ADn_de_pan_(estilo_argentino).jpg",
+        "imageAlt": "Pudim de pão redondo e caramelizado, com uma fatia servida em um prato ao lado.",
+        "imageLicense": "CC BY-SA 4.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
         "id": 12,
@@ -646,8 +679,11 @@
             "name": "Panelinha — croûtons de frigideira",
             "url": "https://panelinha.com.br/receita/croutons-de-frigideira"
         },
-        "image": "",
-        "imageCredit": "",
-        "imageSource": ""
+        "image": "homemade-croutons.webp",
+        "imageCredit": "Foto: Rick McCharles from Calgary, Canada (recorte)",
+        "imageSource": "https://commons.wikimedia.org/wiki/File:Croutons_(1).jpg",
+        "imageAlt": "Cubos e pedaços de pão dourados com ervas em uma frigideira escura.",
+        "imageLicense": "CC BY 2.0",
+        "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0"
     }
 ]

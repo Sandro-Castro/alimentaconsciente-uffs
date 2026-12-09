@@ -21,24 +21,29 @@ function createRecipeCard(recipe) {
     card.id = recipe.slug;
 
     const figure = createElement("figure", "bg-cream");
-    const placeholder = createElement("div", "flex h-40 items-center justify-center text-sm text-slate-600", "Foto ainda não disponível");
+    const placeholder = createElement("div", "flex h-40 items-center justify-center text-sm text-slate-600", "Foto não disponível");
     figure.appendChild(placeholder);
     if (recipe.image) {
-        const image = createElement("img", "hidden h-40 w-full object-cover");
-        image.alt = recipe.name;
+        const image = createElement("img", "h-40 w-full object-cover");
+        image.alt = recipe.imageAlt || recipe.name;
+        image.width = 600;
+        image.height = 338;
         image.loading = "lazy";
-        image.addEventListener("load", () => {
-            image.classList.remove("hidden");
-            placeholder.classList.add("hidden");
-        });
+        image.decoding = "async";
+        placeholder.classList.add("hidden");
         image.addEventListener("error", () => {
             image.classList.add("hidden");
             placeholder.classList.remove("hidden");
         });
-        image.src = "../images/recipes/" + recipe.image;
         figure.appendChild(image);
+        image.src = "../images/recipes/" + recipe.image;
         if (recipe.imageCredit) {
             const caption = createElement("figcaption", "px-2 py-1 text-xs text-slate-600", recipe.imageCredit);
+            if (recipe.imageLicense && recipe.imageLicenseUrl) {
+                const license = createElement("a", "text-link ml-2", recipe.imageLicense);
+                license.href = recipe.imageLicenseUrl;
+                caption.appendChild(license);
+            }
             if (recipe.imageSource) {
                 const source = createElement("a", "text-link ml-2", "Fonte da foto");
                 source.href = recipe.imageSource;
