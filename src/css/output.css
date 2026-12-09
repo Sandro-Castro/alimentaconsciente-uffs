@@ -296,6 +296,9 @@
   .max-w-3xl {
     max-width: var(--container-3xl);
   }
+  .flex-1 {
+    flex: 1;
+  }
   .border-collapse {
     border-collapse: collapse;
   }
